@@ -1,0 +1,6 @@
+{
+  "name": "MCQ Exam Practice",
+  "description": "កម្មវិធីអនុវត្តការប្រឡង MCQ ជាមួយនឹងមុខងារកំណត់ម៉ោង ផ្តល់លទ្ធផលភ្លាមៗ និងបង្កើតសំណួរស្វ័យប្រវត្តិតាមរយៈ AI (Gemini)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
